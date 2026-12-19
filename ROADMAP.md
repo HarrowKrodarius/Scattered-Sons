@@ -30,8 +30,7 @@ Completed within the documented technical scope:
 
 Remaining:
 
-- Remote staging publication (documentation and local staging integration complete).
-- Final collection release preparation.
+- Final collection release preparation (documentation and remote staging publication complete).
 - Collection-wide Base Game, DLC and relevant external
   framework compatibility acceptance.
 - Applicable redistribution and release review.

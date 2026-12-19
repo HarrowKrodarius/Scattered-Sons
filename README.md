@@ -54,7 +54,7 @@ introduce new gameplay balance changes.
 | Local compilation | Not required for the active distribution |
 | Repository organization | Complete |
 | Technical migration validation | Passed within documented scope |
-| Development integration | Technical validation and local staging integration complete; remote staging publication pending |
+| Development integration | Technical validation and remote staging integration complete; release permissions remain under maintainer responsibility |
 | Workshop release | Pending collection release readiness |
 
 Historical RimWorld 1.5 and 1.6 files remain preserved but are
@@ -236,7 +236,9 @@ Save Our Ship 2, Angels of Death and Talons of the Emperor.
 | Shield parry and sword combat | Not exercised in this test |
 
 The native Player.log from the session contained no errors
-naming Scattered Sons definitions.
+caused by Scattered Sons definitions. A GrimWorld Framework
+jump-landing error on a flyer generated at runtime for the
+Imperial Warden backpack is tracked separately.
 
 Manual gameplay observations are tester-reported. Technical
 acceptance applies only to the tested distributions, profiles
