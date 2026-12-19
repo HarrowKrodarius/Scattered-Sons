@@ -18,3 +18,18 @@
 # rules for the affected maintained paths. Preserve existing historical and
 # binary bytes; do not normalize unrelated runtime or generated files.
 # Use explicit CRLF only for Windows scripts that require it.
+
+# GW-008 RimWorld 1.7 continuation: maintained text uses UTF-8/LF.
+# Historical 1.5 and 1.6 content keeps its exact bytes.
+/loadFolders.xml text eol=lf
+/About/*.xml text eol=lf
+/1.7/**/*.xml text eol=lf
+
+# Binary assets are never transformed.
+*.dll binary
+*.pdb binary
+*.png binary
+*.dds binary
+*.psd binary
+*.ogg binary
+*.wav binary

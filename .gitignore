@@ -1,0 +1,61 @@
+# Scattered Sons - ignore rules (GW-005 standard, GW-008 RimWorld 1.7 continuation)
+# Only generated, local or personal files belong here. Mod content folders
+# (About, Common, 1.x, loadFolders.xml) and their Assemblies are always tracked:
+# never add a global *.dll rule.
+
+# --- C# build output and build state (Source/) ---
+/Source/**/bin/
+/Source/**/obj/
+/Source/.build/
+/Source/**/packages/
+*.nupkg
+*.snupkg
+project.lock.json
+*.binlog
+
+# --- IDE and editor state ---
+# Visual Studio
+/Source/**/.vs/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.userosscache
+*.sln.docstates
+*.ncb
+*.opensdf
+*.sdf
+*.VC.db
+# JetBrains Rider / ReSharper
+/Source/**/.idea/
+.idea/
+_ReSharper*/
+*.DotSettings.user
+# VS Code (shared workspace settings could be added later as explicit exceptions)
+.vscode/
+# Vim / Emacs / general
+*.swp
+*.swo
+*~
+\#*\#
+
+# --- Operating system files ---
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# --- Temporary, log and merge leftovers ---
+*.tmp
+*.temp
+*.log
+*.bak
+*.orig
+*.rej
+
+# --- Local packaging output (release builds are made outside the repo) ---
+# Archives are not ignored globally (collection standard; some modules track archives on purpose).
+/dist/
+/Release/
