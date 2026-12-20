@@ -1,6 +1,9 @@
 <Defs>
 	
 	<ThingDef Abstract="true" Name="GW_ScatteredSonsHelmetBase" ParentName="ArmorHelmetMakeableBase">
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Primarchs_Headgear</li>
+		</thingCategories>
 		<techLevel>Spacer</techLevel>
 		<graphicData>
 			<graphicClass>Graphic_Single</graphicClass>

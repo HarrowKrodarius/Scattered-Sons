@@ -29,8 +29,8 @@
 			<shaderType>CutoutComplex</shaderType>
 			<drawSize>1</drawSize>
 		</graphicData>
-		<thingCategories>
-			<li>ApparelArmor</li>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Primarchs_Backpacks</li>
 		</thingCategories>
 		<apparel>
 			<tags>

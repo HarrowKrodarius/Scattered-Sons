@@ -1,6 +1,10 @@
 <Defs>
 
 	<ThingDef ParentName="GWShieldBase" Name="GWSSShieldBase" Abstract="true">
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Primarchs_Shields</li>
+			<li>GW_Shield</li>
+		</thingCategories>
 		<apparel>
 		</apparel>
 		<statBases>
