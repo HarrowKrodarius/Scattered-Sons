@@ -55,7 +55,7 @@ introduce new gameplay balance changes.
 | Repository organization | Complete |
 | Technical migration validation | Passed within documented scope |
 | Development integration | Technical validation and remote staging integration complete; release permissions remain under maintainer responsibility |
-| Workshop release | In preparation (Phase 02) |
+| Workshop release | [Version 1.0.0](https://steamcommunity.com/sharedfiles/filedetails/?id=3860696679), 2026-12-22 |
 
 Historical RimWorld 1.5 and 1.6 files remain preserved but are
 not actively maintained or newly validated.
@@ -113,10 +113,12 @@ Back up existing saves before changing installed mod versions.
 
 ### Steam Workshop
 
-The first Workshop release of the collection is in preparation
-(Phase 02). Until it is announced here, there is no Workshop
-version of this continuation. See [CHANGELOG.md](CHANGELOG.md)
-for what is in version 1.0.0.
+Subscribe to [Scattered Sons on the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860696679)
+and its required items, or get all modules from the
+[GrimWorld Unofficial collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3860700249).
+See [CHANGELOG.md](CHANGELOG.md) for what is in version 1.0.0.
+
+Questions and feedback are welcome on our [Discord server](https://discord.gg/us55kPb4YE).
 
 ## RimWorld 1.7 Migration
 
