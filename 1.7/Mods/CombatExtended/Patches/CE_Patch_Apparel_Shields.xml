@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- GW-057 Step 02.4: Combat Extended values moved out of 1.7/Defs/ThingDefs_Apparel/Apparel_Shields.xml
+	     (they were written inline with MayRequire). Same values; loads only with CE. -->
+
+	<!-- GM_SS_ShieldLionsW -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GM_SS_ShieldLionsW"]/statBases</xpath>
+		<value>
+			<Bulk>8</Bulk>
+			<WornBulk>5</WornBulk>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GM_SS_ShieldLionsW"]/equippedStatOffsets</xpath>
+		<value>
+			<ReloadSpeed>-0.2</ReloadSpeed>
+			<AimingAccuracy>-0.08</AimingAccuracy>
+			<Suppressability>-0.25</Suppressability>
+			<MeleeCritChance>-0.05</MeleeCritChance>
+			<MeleeParryChance>1.0</MeleeParryChance>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GM_SS_ShieldLionsW"]/modExtensions</xpath>
+		<value>
+			<li Class="CombatExtended.ShieldDefExtension">
+				<shieldCoverage>
+					<li>Hands</li>
+					<li>Arms</li>
+					<li>Shoulders</li>
+					<li>Torso</li>
+					<li>Neck</li>
+				</shieldCoverage>
+			</li>
+		</value>
+	</Operation>
+	<!-- GM_SS_ShieldLionsC -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GM_SS_ShieldLionsC"]/statBases</xpath>
+		<value>
+			<Bulk>8</Bulk>
+			<WornBulk>5</WornBulk>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GM_SS_ShieldLionsC"]/equippedStatOffsets</xpath>
+		<value>
+			<ReloadSpeed>-0.2</ReloadSpeed>
+			<AimingAccuracy>-0.08</AimingAccuracy>
+			<Suppressability>-0.25</Suppressability>
+			<MeleeCritChance>-0.05</MeleeCritChance>
+			<MeleeParryChance>1.0</MeleeParryChance>
+		</value>
+	</Operation>
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GM_SS_ShieldLionsC"]/modExtensions</xpath>
+		<value>
+			<li Class="CombatExtended.ShieldDefExtension">
+				<shieldCoverage>
+					<li>Hands</li>
+					<li>Arms</li>
+					<li>Shoulders</li>
+					<li>Torso</li>
+					<li>Neck</li>
+				</shieldCoverage>
+			</li>
+		</value>
+	</Operation>
+
+</Patch>
