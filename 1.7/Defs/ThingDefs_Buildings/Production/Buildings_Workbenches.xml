@@ -96,6 +96,7 @@
 	
 	<WorkGiverDef ParentName="GWFabricationWorkGiverBase">
         <defName>DoBillsScatteredSonsArmorBench</defName>
+        <label>work at Scattered Sons workbenches</label>
         <fixedBillGiverDefs>
             <li>GW_SM_ScatteredSons_ArmorBench</li>
             <li>GW_SM_ScatteredSons_WeaponBench</li>
