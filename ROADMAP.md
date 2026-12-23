@@ -1,12 +1,12 @@
 # Scattered Sons Development Roadmap
 
 The collection-wide development plan is maintained in
-GrimWorld Framework.
+[GrimWorld Framework](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/main/ROADMAP.md).
 
 The authoritative live task tracker is the
 [GrimWorld Development Board](https://github.com/users/HarrowKrodarius/projects/2).
 
-## Phase 01 - Restoration
+## Phase 01 - Restoration (complete)
 
 Task: GW-008.
 
@@ -28,16 +28,12 @@ Completed within the documented technical scope:
 - Automated startup runtime acceptance.
 - Gameplay and save/reload testing in a full mod list.
 
-Remaining:
+## Compatibility Notes
 
-- Final collection release preparation (documentation and remote staging publication complete).
-- Collection-wide Base Game, DLC and relevant external
-  framework compatibility acceptance.
-- Applicable redistribution and release review.
-
-## Final Phase 01 Compatibility Audit
-
-Scattered Sons investigations include:
+The collection-wide compatibility checks before the release are
+complete, with documented limitations; see
+[README.md](README.md) and the central roadmap. Topics noted
+during the restoration of Scattered Sons:
 
 - Gameplay without Combat Extended.
 - Shield parry and sword combat.
@@ -45,14 +41,11 @@ Scattered Sons investigations include:
   Emperor.
 - Other applicable official DLC functionality.
 
-The audit is a mandatory prerequisite for Phase 02.
+## Phase 02 - Initial Workshop Release (complete)
 
-Previously accepted evidence should be reused where applicable.
-
-## Phase 02 - Initial Workshop Release
-
-Publish the restored module as part of the accepted collection,
-after release requirements and permissions have been satisfied.
+Version 1.0.0 was released on 2026-12-22:
+[Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3860696679),
+part of the [GrimWorld Unofficial collection](https://steamcommunity.com/sharedfiles/filedetails/?id=3860700249).
 
 The original Workshop publication identifier must not be reused.
 
@@ -61,12 +54,14 @@ The original Workshop publication identifier must not be reused.
 Potential future work includes:
 
 - Porting and reactivating Primarch Assault for RimWorld 1.7,
-  starting from the preserved rework and its port notes.
+  starting from the preserved rework and its port notes
+  ([GW-063](https://github.com/HarrowKrodarius/Scattered-Sons/issues/2), after the first Necron release).
 - Reworking the module's development setup.
 - Removing the identical copies of Core Imperialis definitions.
 - Further compatibility improvements.
 
-No new gameplay features are required for the initial restoration.
+The order of new work across the collection is in the
+[central roadmap](https://github.com/HarrowKrodarius/GrimWorld-Framework/blob/main/ROADMAP.md#current-order-of-work).
 
 All future development remains subject to the central roadmap,
 technical feasibility and applicable permissions.
